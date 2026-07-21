@@ -12,6 +12,8 @@ dist
 dist-ssr
 *.local
 
+PRD.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

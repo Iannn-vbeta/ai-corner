@@ -15,6 +15,10 @@
   --color-warm-border: #c4a97d;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background-color: #f5edd6;
   background-image:
