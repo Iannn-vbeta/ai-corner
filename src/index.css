@@ -1,0 +1,24 @@
+@import "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap";
+@import "tailwindcss";
+
+@theme {
+  --font-retro: "Playfair Display", serif;
+  --font-terminal: "Share Tech Mono", monospace;
+  --color-mustard: #d4a017;
+  --color-mustard-light: #e8c54a;
+  --color-orange: #b85c22;
+  --color-orange-light: #d47a3a;
+  --color-brown: #5c3a21;
+  --color-brown-dark: #2c1810;
+  --color-cream: #f5edd6;
+  --color-cream-dark: #ede0c8;
+  --color-warm-border: #c4a97d;
+}
+
+body {
+  background-color: #f5edd6;
+  background-image:
+    linear-gradient(rgba(92, 58, 33, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(92, 58, 33, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
