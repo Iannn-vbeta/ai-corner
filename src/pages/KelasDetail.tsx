@@ -22,9 +22,6 @@ function KelasDetail() {
         <Link to="/kelas" className="font-terminal text-sm text-brown/70 hover:text-orange transition-colors mb-6 inline-block">
           &larr; Kembali ke daftar kelas
         </Link>
-        <div className="mb-3">
-          <span className="font-terminal text-xs text-brown/70">{kelas.duration}</span>
-        </div>
         <h1 className="font-retro text-3xl sm:text-4xl text-brown-dark mb-4 leading-tight italic">
           {kelas.title}
         </h1>

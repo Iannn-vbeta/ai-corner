@@ -27,18 +27,15 @@ function MateriDetail() {
           >
             &larr; Kembali ke {kelas.title}
           </Link>
-          <div className="mb-4">
-            <span className="font-terminal text-sm text-brown/70">{kelas.duration}</span>
-          </div>
           <div className="border-2 border-warm-border bg-cream-dark p-10">
             <h1 className="font-retro text-3xl sm:text-4xl text-brown-dark mb-6 leading-tight italic">
               {materi.title}
             </h1>
-            <div className="h-0.5 w-full bg-gradient-to-r from-mustard/50 via-orange/50 to-transparent my-6"></div>
-            <p className="font-terminal text-base text-brown leading-relaxed">
-              Materi ini adalah bagian dari kelas <span className="text-orange font-bold">{kelas.title}</span>.
-              Konten sedang dikembangkan.
-            </p>
+            <div className="h-0.5 w-full bg-gradient-to-r from-mustard/50 via-orange/50 to-transparent my-6"></div>  
+              <p className="font-terminal text-base text-brown leading-relaxed">
+                Materi ini adalah bagian dari kelas <span className="text-orange font-bold">{kelas.title}</span>.
+                Konten sedang dikembangkan.
+              </p>
           </div>
         </div>
 

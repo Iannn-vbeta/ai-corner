@@ -40,9 +40,6 @@ function Kelas() {
               to={`/kelas/${kelas.slug}`}
               className="group block border-2 border-warm-border bg-cream-dark p-6 transition-all hover:border-orange hover:shadow-[4px_4px_0_#b85c22]"
             >
-              <div className="mb-4">
-                <span className="font-terminal text-xs text-brown/70">{kelas.duration}</span>
-              </div>
               <h2 className="font-retro text-lg text-brown-dark mb-3 group-hover:text-orange transition-colors">
                 {kelas.title}
               </h2>

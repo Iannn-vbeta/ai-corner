@@ -14,7 +14,7 @@ export interface KelasItem {
 
 export const kelasList: KelasItem[] = [
   {
-    slug: "machine-learning-dasar",
+    slug: "machine-learning",
     title: "Machine Learning Dasar",
     description: "Pelajari konsep fundamental machine learning, supervised & unsupervised learning.",
     level: "Pemula",
@@ -98,19 +98,6 @@ export const kelasList: KelasItem[] = [
       { title: "Monte Carlo Methods", slug: "monte-carlo-methods" },
       { title: "Q-Learning & Deep Q-Network", slug: "q-learning-deep-q-network" },
       { title: "Proyek Game Agent", slug: "proyek-game-agent" },
-    ],
-  },
-  {
-    slug: "ai-untuk-bisnis",
-    title: "AI untuk Bisnis",
-    description: "Implementasi AI dalam strategi bisnis dan pengambilan keputusan.",
-    level: "Pemula",
-    duration: "4 pertemuan",
-    materi: [
-      { title: "AI dalam Dunia Bisnis", slug: "ai-dalam-dunia-bisnis" },
-      { title: "Predictive Analytics", slug: "predictive-analytics" },
-      { title: "Customer Segmentation", slug: "customer-segmentation" },
-      { title: "Proyek Implementasi AI", slug: "proyek-implementasi-ai" },
     ],
   },
 ]
